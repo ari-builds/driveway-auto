@@ -1,0 +1,145 @@
+{
+  "business": {
+    "name": "Driveway Auto",
+    "tagline": "We come to you. No garage. No towing. No wait.",
+    "phone": "(647) 555-0192",
+    "email": "hello@drivewayauto.ca",
+    "address": "Serving the Greater Toronto Area & Peel Region",
+    "city": "Toronto",
+    "state": "ON",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "hours": {
+      "weekdays": "7:00 AM - 7:00 PM",
+      "saturday": "8:00 AM - 6:00 PM",
+      "sunday": "Emergency Only",
+      "emergency": "24/7"
+    },
+    "founded": 2024,
+    "license": "Fully Insured"
+  },
+  "hero": {
+    "headline": "Oil Changes & Auto Maintenance at Your Doorstep",
+    "subheadline": "Skip the towing fees and garage wait times. We bring the shop to your driveway — oil changes, alternators, batteries, filters, and more. Open 24/7 for emergencies. Same-day service across the GTA.",
+    "cta": "Book Now: (647) 555-0192",
+    "photo": "https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=1400&h=700&fit=crop&q=80"
+  },
+  "gallery": [
+    { "url": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&h=400&fit=crop&q=80", "alt": "Mobile oil change in driveway" },
+    { "url": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&h=600&fit=crop&q=80", "alt": "Professional mobile mechanic" },
+    { "url": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&h=400&fit=crop&q=80", "alt": "Mobile mechanic van equipped" },
+    { "url": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&h=400&fit=crop&q=80", "alt": "Oil change service" },
+    { "url": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&h=600&fit=crop&q=80", "alt": "Battery testing and replacement" },
+    { "url": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop&q=80", "alt": "Happy customer with serviced car" }
+  ],
+  "services": [
+    {
+      "name": "24/7 Emergency Service",
+      "description": "Car won't start at 2 AM? Dead battery in a parking lot? Alternator died on the highway? We respond to emergencies around the clock. Call anytime — we'll be there.",
+      "icon": "siren"
+    },
+    {
+      "name": "Oil Changes",
+      "description": "Full synthetic, synthetic blend, or conventional oil. We drain, replace the filter, and refill — all in your driveway. Most jobs done in 20 minutes.",
+      "icon": "droplet"
+    },
+    {
+      "name": "Alternator Replacement",
+      "description": "Dead alternator leaving you stranded? We test, remove, and install a new alternator at your location. No tow truck needed.",
+      "icon": "zap"
+    },
+    {
+      "name": "Battery Service",
+      "description": "Free battery testing, terminals cleaned, and replacement if needed. We carry top-brand batteries for cars, trucks, and SUVs.",
+      "icon": "battery"
+    },
+    {
+      "name": "Filter Changes",
+      "description": "Engine air filter, cabin air filter, or oil filter swap. Clean filters improve fuel economy and keep your engine healthy.",
+      "icon": "wind"
+    },
+    {
+      "name": "Wiper Blades & Bulbs",
+      "description": "Streaky wipers or a burnt-out headlight? We'll swap them on the spot. We carry all standard sizes in the van.",
+      "icon": "light"
+    },
+    {
+      "name": "Multi-Point Check",
+      "description": "Not sure what your car needs? We do a 20-point visual inspection and let you know what's urgent vs. what can wait.",
+      "icon": "clipboard"
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Saved me $200 in towing fees. My alternator died in the driveway and these guys were here within 2 hours. Installed a new one right there. Unreal convenience.",
+      "author": "Jason M - Mississauga",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "I work from home and never want to sit in a garage waiting room again. They came to my place, changed my oil in 15 minutes, and I went back to my desk. This is the future.",
+      "author": "Sarah L - Brampton",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Called them for a battery that was dying. They tested it, showed me the results on their meter, replaced it on the spot, and it was cheaper than Canadian Tire. 10/10.",
+      "author": "Raj P - Etobicoke",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "As a single mom with two kids, getting to a garage is a nightmare. These guys come to me. Oil change done while my kids played in the yard. Life-changing service.",
+      "author": "Michelle T - Vaughan",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Used them for both our family cars. Oil changes back to back in the driveway. Fair price, great communication, showed up on time. Now they do all our maintenance.",
+      "author": "David & Karen W - Oakville",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Skeptic here — I thought mobile mechanics would be sketchy. Wrong. Professional equipment, showed me the old parts, explained everything. Genuinely better than a shop.",
+      "author": "Chris B - Richmond Hill",
+      "rating": 5,
+      "source": "Yelp"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you offer 24/7 emergency service?",
+      "answer": "Absolutely. We're available around the clock for emergencies — dead battery at 2 AM, car won't start before work, alternator dies in a parking lot. Call anytime at (647) 555-0192 and we'll get someone to you fast."
+    },
+    {
+      "question": "Do I need to be home for the service?",
+      "answer": "As long as the car is accessible in a driveway or parking spot, we can work on it. Many customers leave the keys and go about their day. We text you before and after."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We cover the Greater Toronto Area and Peel Region — Toronto, Mississauga, Brampton, Vaughan, Etobicoke, Oakville, Richmond Hill, Markham, and surrounding areas."
+    },
+    {
+      "question": "What if the repair turns out to be more complex than expected?",
+      "answer": "We're honest. If something requires a licensed 310S repair (brakes, steering, suspension), we'll tell you and recommend a trusted shop. We only do what we can do right."
+    },
+    {
+      "question": "How do you handle pricing?",
+      "answer": "Transparent flat-rate pricing. We quote you before starting — parts + labour, no surprises. If the job takes longer than expected, the price doesn't change."
+    },
+    {
+      "question": "What if the weather is bad?",
+      "answer": "Light rain? We work through it. Heavy snow or ice storms? We'll reschedule for safety. We'll always text you the morning of to confirm."
+    },
+    {
+      "question": "Do you provide parts or do I need to buy them?",
+      "answer": "We carry common parts in our van — filters, oil, batteries, alternators, wiper blades, bulbs. If you want a specific brand or part, we're happy to install what you provide."
+    }
+  ],
+  "contact": {
+    "headline": "Book Your Service",
+    "subheadline": "Tell us what your car needs. We'll get back to you within 30 minutes with a quote and available times.",
+    "formFields": ["name", "email", "phone", "vehicle", "service", "message"]
+  }
+}

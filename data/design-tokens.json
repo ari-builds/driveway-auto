@@ -1,0 +1,24 @@
+{
+  "colors": {
+    "primary": "#1a1a2e",
+    "primaryLight": "#2d2d44",
+    "secondary": "#f39c12",
+    "accent": "#fef3e2",
+    "background": "#ffffff",
+    "surface": "#fafafa",
+    "surfaceAlt": "#f0f0f0",
+    "text": "#1a1a2e",
+    "textLight": "#6b7280",
+    "textInverse": "#ffffff",
+    "border": "#e5e7eb",
+    "success": "#059669",
+    "error": "#dc2626"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "Inter"
+  },
+  "radius": "12px",
+  "shadow": "0 4px 12px rgba(0,0,0,0.06)",
+  "style": "modern"
+}
