@@ -4,11 +4,11 @@
     "tagline": "We come to you. No garage. No towing. No wait.",
     "phone": "(647) 555-0192",
     "email": "hello@drivewayauto.ca",
-    "address": "Serving the Greater Toronto Area & Peel Region",
-    "city": "Toronto",
-    "state": "ON",
-    "lat": 43.6532,
-    "lng": -79.3832,
+    "address": "Serving Calgary & Surrounding Areas",
+    "city": "Calgary",
+    "state": "AB",
+    "lat": 51.0447,
+    "lng": -114.0719,
     "hours": {
       "weekdays": "7:00 AM - 7:00 PM",
       "saturday": "8:00 AM - 6:00 PM",
@@ -20,8 +20,8 @@
   },
   "hero": {
     "headline": "Oil Changes & Auto Maintenance at Your Doorstep",
-    "subheadline": "Skip the towing fees and garage wait times. We bring the shop to your driveway — oil changes, alternators, batteries, filters, and more. Open 24/7 for emergencies. Same-day service across the GTA.",
-    "cta": "Book Now: (647) 555-0192",
+    "subheadline": "Skip the towing fees and garage wait times. We bring the shop to your driveway — oil changes, alternators, batteries, filters, and more. Open 24/7 for emergencies. Same-day service across Calgary.",
+    "cta": "Book Now: (403) 555-0192",
     "photo": "https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=1400&h=700&fit=crop&q=80"
   },
   "gallery": [
@@ -72,37 +72,37 @@
   "reviews": [
     {
       "text": "Saved me $200 in towing fees. My alternator died in the driveway and these guys were here within 2 hours. Installed a new one right there. Unreal convenience.",
-      "author": "Jason M - Mississauga",
+      "author": "Jason M - Airdrie",
       "rating": 5,
       "source": "Google"
     },
     {
       "text": "I work from home and never want to sit in a garage waiting room again. They came to my place, changed my oil in 15 minutes, and I went back to my desk. This is the future.",
-      "author": "Sarah L - Brampton",
+      "author": "Sarah L - Okotoks",
       "rating": 5,
       "source": "Google"
     },
     {
       "text": "Called them for a battery that was dying. They tested it, showed me the results on their meter, replaced it on the spot, and it was cheaper than Canadian Tire. 10/10.",
-      "author": "Raj P - Etobicoke",
+      "author": "Raj P - Tuscany",
       "rating": 5,
       "source": "Google"
     },
     {
       "text": "As a single mom with two kids, getting to a garage is a nightmare. These guys come to me. Oil change done while my kids played in the yard. Life-changing service.",
-      "author": "Michelle T - Vaughan",
+      "author": "Michelle T - Chestermere",
       "rating": 5,
       "source": "Google"
     },
     {
       "text": "Used them for both our family cars. Oil changes back to back in the driveway. Fair price, great communication, showed up on time. Now they do all our maintenance.",
-      "author": "David & Karen W - Oakville",
+      "author": "David & Karen W - Cochrane",
       "rating": 5,
       "source": "Google"
     },
     {
       "text": "Skeptic here — I thought mobile mechanics would be sketchy. Wrong. Professional equipment, showed me the old parts, explained everything. Genuinely better than a shop.",
-      "author": "Chris B - Richmond Hill",
+      "author": "Chris B - Bridlewood",
       "rating": 5,
       "source": "Yelp"
     }
@@ -110,7 +110,7 @@
   "faq": [
     {
       "question": "Do you offer 24/7 emergency service?",
-      "answer": "Absolutely. We're available around the clock for emergencies — dead battery at 2 AM, car won't start before work, alternator dies in a parking lot. Call anytime at (647) 555-0192 and we'll get someone to you fast."
+      "answer": "Absolutely. We're available around the clock for emergencies — dead battery at 2 AM, car won't start before work, alternator dies in a parking lot. Call anytime at (403) 555-0192 and we'll get someone to you fast."
     },
     {
       "question": "Do I need to be home for the service?",
@@ -118,7 +118,7 @@
     },
     {
       "question": "What areas do you serve?",
-      "answer": "We cover the Greater Toronto Area and Peel Region — Toronto, Mississauga, Brampton, Vaughan, Etobicoke, Oakville, Richmond Hill, Markham, and surrounding areas."
+      "answer": "We cover Calgary and surrounding areas — Airdrie, Okotoks, Cochrane, Chestermere, Tuscany, Bridlewood, and surrounding communities."
     },
     {
       "question": "What if the repair turns out to be more complex than expected?",
